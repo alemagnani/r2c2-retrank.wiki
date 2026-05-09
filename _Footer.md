@@ -1,0 +1,1 @@
+retrank @ NTCIR-19 R2C2 · Submitted 2026-05-15 · [📄 paper](https://github.com/alemagnani/r2c2-retrank/blob/main/docs/paper_draft.pdf) · [📦 retrank-AC.zip](https://github.com/alemagnani/r2c2-retrank/blob/main/data/runs/retrank-AC.zip) · [🧪 source](https://github.com/alemagnani/r2c2-retrank)
