@@ -5,6 +5,7 @@
 **Headline**
 - [Headline Results](Headline-Results)
 - [The R_O Bottleneck](The-RO-Bottleneck)
+- [Oracle Upper Bounds](Oracle-Bounds)
 - [Final Submission](Final-Submission)
 
 **Engineering**
